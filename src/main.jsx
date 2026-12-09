@@ -8,6 +8,7 @@ import Ex1 from './ExerciciosChat/Ex1/Ex1';
 import App6 from './App6/App6';
 import App7 from './App7/App7';
 import Form from './Form/Form';
+import AppReact from './ReactRouter/AppRouter';
 
 // ReactDOM.createRoot(document.getElementById('root')).render(<App1 />);
-ReactDOM.createRoot(document.getElementById('root')).render(<Form />);
+ReactDOM.createRoot(document.getElementById('root')).render(<AppReact />);
