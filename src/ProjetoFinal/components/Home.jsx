@@ -1,11 +1,17 @@
-import React from "react";
+import React from 'react';
+import Feed from './feed/Feed';
+import Head from './helper/Head';
 
 const Home = () => {
-    return (
-        <div>
-            home
-        </div>
-    )
-}
+  return (
+    <section className="container mainContainer">
+      <Head
+        title="Fotos"
+        description="Home do site Dogs, com o feed de fotos."
+      />
+      <Feed />
+    </section>
+  );
+};
 
 export default Home;
